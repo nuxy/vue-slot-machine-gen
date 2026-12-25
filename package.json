@@ -29,7 +29,7 @@
   "author": "Marc S. Brooks <devel@mbrooks.info> (https://mbrooks.info)",
   "license": "MIT",
   "dependencies": {
-    "slot-machine-gen": "^1.3.9",
+    "slot-machine-gen": "^1.4.0",
     "vue": "^3.5.42"
   },
   "devDependencies": {
