@@ -38,7 +38,7 @@
     "@babel/eslint-parser": "^8.1.8",
     "@babel/preset-env": "^8.1.5",
     "babel-loader": "^10.1.1",
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "webpack": "^5.110.1",
     "webpack-cli": "^5.1.4"
   },
