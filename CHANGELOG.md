@@ -11,6 +11,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Replaced ESLint deprecated release
 - Renamed Babel config to recommended
 
-## 1.3.5 - 2026-10-09
+## [1.3.5] - 2026-10-09
 
 - Documentation and publishing changes
