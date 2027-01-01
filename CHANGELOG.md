@@ -25,3 +25,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Removed unused package (@node-minify)
 - Removed webpack (bundled with CLI)
 - Removed @babel/core (bundled with CLI)
+
+## [1.4.1] - 2027-01-01
+
+- Upgraded slot-machine-gen to latest release
+- Updated copyright year / license URL
+- NPM security updates
